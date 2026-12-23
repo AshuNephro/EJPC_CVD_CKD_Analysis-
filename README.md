@@ -36,7 +36,7 @@ Messages that a model was skipped in the small follow-up subset are expected wit
 
 ## Methods in brief
 
-- Outcome: incident CKD; kidney failure (ESRD) as a secondary outcome.
+- Outcome: incident CKD defined using ICD codes
 - Exposures: prevalent CVD burden (0, 1, 2, ≥3) and subtypes (heart failure, myocardial infarction, atrial fibrillation, stroke, peripheral artery disease); incident CVD as a time-varying exposure.
 - Models: cause-specific Cox models stratified by assessment centre; Fine–Gray subdistribution models (`survival::finegray`) with death as a competing event; Aalen–Johansen cumulative incidence; restricted mean time lost to CKD; lag analyses at 3, 6 and 12 months; incident cataract as a negative control outcome; sensitivity analysis in participants with follow-up eGFR and UACR.
 
